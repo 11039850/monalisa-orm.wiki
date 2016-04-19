@@ -16,12 +16,48 @@
 10. */ 标准的Java文档注释结束符
 
 
-#Example-1
+#例子
+=================================================================
 ```java
-	String lines = ""/**~ {
-		SELECT * 
-			FROM user
-			WHERE name="zzg"
-	}*/;
-	System.out.println(lines);
+System.out.println(""/**~ {
+	SELECT * 
+		FROM user
+		WHERE name="zzg"
+}*/);
+```
+Output:
+```sql
+SELECT * 
+	FROM user
+	WHERE name="zzg"
+```
+
+=================================================================
+```java
+String lines = "SELECT "/**~ {
+	* 
+		FROM user
+		WHERE name="zzg"
+}*/;
+System.out.println(lines);
+```
+Output:
+```sql
+SELECT * 
+	FROM user
+	WHERE name="zzg"
+```
+
+=================================================================
+```java
+String lines = ""/**~ {
+	Hello *\/
+	"World!"
+}*/;
+System.out.println(lines);
+```
+Output:
+```sql
+Hello */
+"World!"
 ```
