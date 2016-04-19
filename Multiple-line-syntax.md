@@ -16,7 +16,7 @@
 10. */ 标准的Java文档注释结束符
 
 
-#例子
+#Example
 
 ```java
 String lines = ""/**~ {
