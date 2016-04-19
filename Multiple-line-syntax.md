@@ -1,0 +1,14 @@
+#Multiple-line syntax
+
+![image](https://github.com/11039850/monalisa-core/raw/master/doc/images/multi-lines-usage.png)
+
+1. 任意Java字符串
+2. 0-n个空白字符(space,\t, \r\n)
+3. /** 标准的Java文档注释起始符
+4. ~或= 指示该段注释为多行字符串 （注意：和/**紧密相连，前面不能有空白字符）
+5. 0-n个空白字符
+6. {  多行字符串的开始标记
+7. 任意字符串 (如需要输出注释结束符 */ 则需用 *\/  这3个字符替代)
+8. }  多行字符串的结束标记
+9. 0-n个空白字符
+10. */ 标准的Java文档注释结束符
