@@ -15,6 +15,7 @@
 9. 0-n个空白字符
 10. */ 标准的Java文档注释结束符
 
+[Plugin install](https://github.com/11039850/monalisa-db/wiki/Code%20Generator#eclipse-plugin)
 
 #Example
 
