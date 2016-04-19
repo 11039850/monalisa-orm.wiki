@@ -76,10 +76,10 @@ Call DBGeneratorMain in your java project.
 
 
 # Using the database takes only 1 line of code
-![image](https://github.com/11039850/monalisa-core/raw/master/doc/images/db_save.jpg)
+![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/db_save.jpg)
 
 # Support dynamic SQL code auto to result class
-![image](https://github.com/11039850/monalisa-core/raw/master/doc/images/select_save.jpg)
+![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/select_save.jpg)
 
 # Support written multiple-line syntax in the Java code
-![image](https://github.com/11039850/monalisa-core/raw/master/doc/images/multi_lines.png)
+![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/multi_lines.png)
