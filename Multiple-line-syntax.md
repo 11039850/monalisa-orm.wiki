@@ -2,7 +2,7 @@
 
 ![image](https://github.com/11039850/monalisa-core/raw/master/doc/images/multi-lines-usage.png)
 
-1. 任意合法的Java字符串, 主要是为了保证整体符合Java语法。
+1. 任意合法的Java字符串
 2. 0-n个空白字符(space,\t, \r\n)
 3. /** 标准的Java文档注释起始符
 4. ~或= 指示该段注释为多行字符串 （注意：和/**紧密相连，前面不能有空白字符）
