@@ -17,6 +17,20 @@
 
 
 #例子
+
+```java
+String lines = ""/**~ {
+	SELECT * 
+		FROM user
+		WHERE name="zzg"
+}*/;
+System.out.println(lines);
+```
+```sql
+SELECT * 
+	FROM user
+	WHERE name="zzg"
+```
 =================================================================
 ```java
 System.out.println(""/**~ {
@@ -25,7 +39,6 @@ System.out.println(""/**~ {
 		WHERE name="zzg"
 }*/);
 ```
-Output:
 ```sql
 SELECT * 
 	FROM user
@@ -34,30 +47,28 @@ SELECT *
 
 =================================================================
 ```java
-String lines = "SELECT "/**~ {
-	* 
-		FROM user
-		WHERE name="zzg"
-}*/;
-System.out.println(lines);
-```
-Output:
-```sql
-SELECT * 
-	FROM user
-	WHERE name="zzg"
-```
-
-=================================================================
-```java
-String lines = ""/**~ {
-	Hello *\/
+String lines = "H"/**~ 
+{
+	ello *\/
 	"World!"
 }*/;
 System.out.println(lines);
 ```
-Output:
 ```sql
 Hello */
 "World!"
+```
+
+=================================================================
+```java
+String lines = "H"/**= {
+	ello *\/
+	"World!"
+}*/;
+System.out.println(lines);
+```
+```sql
+H
+			ello */
+			"World!"
 ```
