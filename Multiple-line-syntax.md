@@ -14,3 +14,14 @@
 8. }  多行字符串的结束标记
 9. 0-n个空白字符
 10. */ 标准的Java文档注释结束符
+
+
+#Example-1
+```java
+	String lines = ""/**~ {
+		SELECT * 
+			FROM user
+			WHERE name="zzg"
+	}*/;
+	System.out.println(lines);
+```
