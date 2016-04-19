@@ -49,13 +49,13 @@ SELECT *
 ```java
 String lines = "H"/**~ {
 	ello *\/
-	"World!"
+	{"World!"}
 }*/;
 System.out.println(lines);
 ```
 ```sql
 Hello */
-"World!"
+{"World!"}
 ```
 
 =================================================================
