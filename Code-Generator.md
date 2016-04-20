@@ -71,15 +71,14 @@ Call DBGeneratorMain in your java project.
 
 * Download [plugin](https://github.com/11039850/monalisa-core/raw/master/plugins/com.tsc9526.monalisa.plugin.eclipse_0.8.0.jar) and place to eclipse/plugins directory
 * Restart eclipse
-* To ensure that Annotation Processing enabled (Properties->Java Compiler)
-* To ensure that @Select checked (Preferences->Java->Editor->Save Action -> Configure -> monalisa)
-
-
-### Using the database takes only 1 line of code
-![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/db_save.jpg)
-
-### Support dynamic SQL code auto to result class
-![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/select_save.jpg)
 
 ### Support written multiple-line syntax in the Java code
 ![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/multi_lines.png)
+
+### Using the database takes only 1 line of code
+* Ensure that Annotation Processing enabled (Properties->Java Compiler)
+![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/db_save.jpg)
+
+### Support dynamic SQL code auto to result class
+* Ensure that @Select checked (Preferences->Java->Editor->Save Action -> Configure -> monalisa)
+![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/select_save.jpg)
