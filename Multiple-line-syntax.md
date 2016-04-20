@@ -3,7 +3,7 @@
 ![image](https://github.com/11039850/monalisa-core/raw/master/doc/images/multi-lines-usage.png)
 
 1. 任意合法的Java字符串
-2. 0-n个空白字符(space,\t, \r\n)
+2. 0-n个空白字符(space,\t, \r, \n)
 3. /** 标准的Java文档注释起始符
 4. ~或= 指示该段注释为多行字符串 （注意：和/**紧密相连，前面不能有空白字符）
    <br/>~: 忽略多行字符串中的起始地空白行, 并以第一行为标准进行缩进
