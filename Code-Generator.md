@@ -76,9 +76,9 @@ Call DBGeneratorMain in your java project.
 ![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/multi_lines.png)
 
 ### Using the database takes only 1 line of code
-* Ensure that Annotation Processing enabled (Properties->Java Compiler)
+* Ensure Annotation Processing enabled (Properties->Java Compiler)
 ![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/db_save.jpg)
 
 ### Support dynamic SQL code auto to result class
-* Ensure that @Select checked (Preferences->Java->Editor->Save Action -> Configure -> monalisa)
+* Ensure @Select checked (Preferences->Java->Editor->Save Action -> Configure -> monalisa)
 ![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/select_save.jpg)
