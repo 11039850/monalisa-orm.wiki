@@ -34,16 +34,16 @@ SELECT *
 ```
 =================================================================
 ```java
-System.out.println(""/**~ {
+System.out.println("	"/**~ {
 	SELECT * 
-		FROM user
-		WHERE name="zzg"
+	FROM user
+	WHERE name="zzg"
 }*/);
 ```
 ```sql
-SELECT * 
-	FROM user
-	WHERE name="zzg"
+	SELECT * 
+FROM user
+WHERE name="zzg"
 ```
 
 =================================================================
