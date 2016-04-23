@@ -72,7 +72,7 @@ Call DBGeneratorMain in your java project.
 * Download [plugin](https://github.com/11039850/monalisa-core/raw/master/plugins/com.tsc9526.monalisa.plugin.eclipse_0.8.0.jar) and place to eclipse/plugins directory
 * Restart eclipse
 
-### Support written multiple-line syntax in the Java code
+### Support written multiple-line syntax in the Java code. [Detail](https://github.com/11039850/monalisa-db/wiki/Multiple-line%20syntax)
 ![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/multi_lines.png)
 
 ### Using the database takes only 1 line of code
