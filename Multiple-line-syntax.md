@@ -71,6 +71,6 @@ System.out.println(lines);
 ```
 ```sql
 H
-			ello */
-			"World!"
+	ello */
+	"World!"
 ```
