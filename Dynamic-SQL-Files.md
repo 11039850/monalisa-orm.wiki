@@ -1,5 +1,5 @@
 # Dynamic SQL Files
-* Create sql file： demo.jsp (suffix with ".jsp" or ".mql"), place it into project folder: sql
+* Create sql file： demo.jsp (suffix with ".jsp"), place it into project folder: sql
 * Open with jsp editor, for example:
 ```jsp
 	
