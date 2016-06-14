@@ -70,7 +70,7 @@ Call DBGeneratorMain in your java project.
 ## eclipse plugin 
 <a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2815718" class="drag" title="Drag to your running Eclipse workspace to install monalisa-eclipse"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install monalisa-db" /></a>
 
-* Download [plugin](https://github.com/11039850/monalisa-core/raw/master/plugins/com.tsc9526.monalisa.plugin.eclipse_0.8.0.jar) and place to eclipse/plugins directory
+* Download [plugin](https://github.com/11039850/monalisa-core/raw/master/plugins/com.tsc9526.monalisa.plugin.eclipse_1.0.0.jar) and place to eclipse/plugins directory
 * Restart eclipse
 
 ### Support written multiple-line syntax in the Java code. 
