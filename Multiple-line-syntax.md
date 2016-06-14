@@ -4,11 +4,11 @@
 
 1. any legal Java string
 2. 0-n white-space characters (space,\t, \r, \n)
-3. /** standard Java documentation comment start characters
-4. ~ or = indicates which note that multiline strings (*Note*: ** and ~ are closely linked, not preceded by white-space characters)
+3. /** standard Java documentation comment start flag
+4. ~ or = indicates that multiline strings (*Note*: ** and ~ are closely linked, not preceded by white-space characters)
 <Br/> ~: ignore initial blank lines in a multiline string, standards of conduct and first indent
 <Br/> =: keep full format for multiline strings
-5. 0-n a white-space character
+5. 0-n a white-space characters
 6. { multiline string start flag
 7. any string (*Note*: If the content contains a comment terminator */ you will need to write *\/ the 3 character instead)
 8. } multiline string end flag
