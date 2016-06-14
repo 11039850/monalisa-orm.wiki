@@ -10,7 +10,7 @@
 <Br/> =: keep full format for multiline strings
 5. 0-n a white-space character
 6. { multiline string start flag
-7. any string (*Note*: If the content contains a comment terminator */ you will need to *\/ the 3 character substitution)
+7. any string (*Note*: If the content contains a comment terminator */ you will need to write *\/ the 3 character instead)
 8. } multiline string end flag
 9. 0-n white-space characters
 10. */ standard Java documentation comment terminator flag
