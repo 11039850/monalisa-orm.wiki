@@ -55,7 +55,7 @@ SELECT *
 ```
 =================================================================
 ```java
-System.out.println("	"/**~ {
+System.out.println("	"/**~{
 	SELECT * 
 	FROM user
 	WHERE name="zzg"
