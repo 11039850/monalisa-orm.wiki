@@ -23,7 +23,7 @@ Plugins are installed, you can follow the above syntax for writing a multiline s
 # References
 Video reference ([Youtube](http://www.youtube.com/watch?v=3qpr0J7D7cQ) or [Youku](http://v.youku.com/v_show/id_XMTU0ODk1MzA2MA==.html)).
 
-In order to facilitate writing, video set in the Eclipse Java Editor templates named mline, so just need to enter in a Java Editor mline, will automatically insert the multiple-line syntax, very convenient.
+In order to facilitate writing, you can setup java editor templates, so just need to enter "mline" in a Java Editor, will automatically insert the multiple-line syntax, very convenient!
 
 _Template setting method: Windows->Preferences->Java->Editor->Templates on the right new a name: mline, input:_ 
 
