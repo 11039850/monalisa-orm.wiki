@@ -25,18 +25,14 @@ Video reference ([Youtube](http://www.youtube.com/watch?v=3qpr0J7D7cQ) or [Youku
 
 In order to facilitate writing, you can setup java editor templates, so just need to enter "mline" in a Java Editor, will automatically insert the multiple-line syntax, very convenient!
 
-_Template setting method: Windows->Preferences->Java->Editor->Templates on the right new a name: mline, input:_ 
+_Template setting method: Windows->Preferences->Java->Editor->Templates, create new a name: mline, input:_ 
 
 `""/**~{${cursor}}*/`
 
 **Special Note:**
-Move mouse on the light red areas, you can see the original Java code.
+Move mouse on the light red areas, you can see the original java code.
 
 ![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/multi_lines_01.png)
-
-If the editor does not appear light red areas on the left, the multiple-line syntax is not in force, actually received will be the empty string. This may be outside of your Eclipse editor to write (or use a non-Java Editor to open and save), and only in the Eclipse environment, resave it with the Java Edito. 
-
-
 
 #Example
 
