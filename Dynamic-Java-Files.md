@@ -1,0 +1,128 @@
+# 基本用法
+使用前，请参考 [这里](Code Generator#eclipse插件) 先安装插件
+
+## 数据库定义
+
+1: 假定数据库为本机: test, 用户名和密码均为: root
+```java
+@DB(url="jdbc:mysql://127.0.0.1:3306/test?allowMultiQueries=true" ,username="root", password="root")
+public interface TestDB {  
+	public static DBConfig DB=DBConfig.fromClass(TestDB.class); //该定义方便后续直接执行查询
+}
+```
+2: 创建测试表和数据
+
+执行下面的代码 或 使用数据库工具运行其中的SQL
+```java
+public class Create {
+	public static void main(String[] args) {  
+		TestDB.DB.execute(""/**~{
+			DROP TABLE IF EXISTS `user` ;
+			DROP TABLE IF EXISTS `blog` ;
+			
+		  	CREATE TABLE IF NOT EXISTS `user` (
+			  `id`     int(11)     NOT NULL AUTO_INCREMENT COMMENT '用户ID',
+			  `name`   varchar(64) NOT NULL                COMMENT '用户名称',
+			  `passwd` varchar(64) DEFAULT '123456'        COMMENT '用户密码' ,
+			  `status` int(11)     DEFAULT 1               COMMENT '用户状态: 0-禁用, 1-正常',
+			  PRIMARY KEY (`id`)
+			) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT '用户表';
+			 
+			CREATE TABLE IF NOT EXISTS  `blog` (
+			  `id`      int(11)      NOT NULL AUTO_INCREMENT COMMENT '博客ID',
+			  `user_id` int(11)      NOT NULL                COMMENT '用户ID',
+			  `title`   varchar(64)  NOT NULL                COMMENT '博客标题',
+			  `content` text     DEFAULT NULL                COMMENT '博客内容' ,
+			  `create_time` DATETIME NOT NULL                COMMENT '创建时间' ,
+			  `status` int(11)   DEFAULT NULL                COMMENT '博客状态: 0-禁用, 1-正常',
+			  PRIMARY KEY (`id`)
+			) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT '博客表';
+		 
+			INSERT INTO `user`(id,name,passwd,status)VALUES(1,"zzg1","123",1);
+			INSERT INTO `user`(id,name,passwd,status)VALUES(2,"zzg2","123",1);
+			INSERT INTO `user`(id,name,passwd,status)VALUES(3,"zzg3","123",1);
+			
+			INSERT INTO `blog`(user_id,title,content,status,create_time)VALUES(1,'Hello-11','Test Content 11',1,now());
+			INSERT INTO `blog`(user_id,title,content,status,create_time)VALUES(1,'Hello-12','Test Content 12',1,now());
+			INSERT INTO `blog`(user_id,title,content,status,create_time)VALUES(1,'Hello-13','Test Content 13',1,now());
+			INSERT INTO `blog`(user_id,title,content,status,create_time)VALUES(1,'Hello-14','Test Content 14',0,now());
+			INSERT INTO `blog`(user_id,title,content,status,create_time)VALUES(1,'Hello-15','Test Content 15',0,now());
+		}*/);
+	}
+}
+```
+
+## 数据访问类
+
+数据访问类，建议该类只涉及数据库相关的一些操作， 不要引入复杂的业务逻辑。
+
+```java
+public class UserBlogDao {
+	final static long $VERSION$= 7L; //!!! 版本号, 每次保存为自动 +1
+	
+	@Select(name="test.result.UserBlogs") //自动生成结果类, 如果不指定name, 则默认值为: Result + 方法名
+	public List<UserBlogs>  selectUserBlogs(int user_id){ //!!! 保存后会自动修改该方法的返回类型为： List<UserBlogs>
+		Query q=TestDB.DB.createQuery();
+		           
+		q.add(""/**~{
+				SELECT a.id,a.name,b.title, concat(b.content,'x00x') as content,b.create_time
+					FROM user a, blog b   
+					WHERE a.id=b.user_id AND a.id=?
+		}*/, user_id);
+		 
+		return q.getList(UserBlogs.class); //!!! 保存后会自动修改返回类型为: UserBlogs.class
+	} 
+	
+	@Tx  //在一个事务中运行这个方法
+	public void  updateUserBlog(int user_id,int blog_id){
+		User user=User.SELECT().selectByPrimaryKey(user_id);
+		Blog blog=Blog.SELECT().selectByPrimaryKey(blog_id);
+		
+		user.setName("new name").update();
+		blog.setContent("new content").update();
+	}
+}
+```
+
+## 调用示例
+```java
+public class UserAction {
+	public static void main(String[] args)throws Exception {
+		UserAction action=new UserAction();
+		action.findUserBlogs(1);
+	}
+	
+	/**
+	 * 这里需要调用 Query.Create()来创建数据访问类. 
+	 * 不能直接调用new, 否则会丢失@Tx标记方法的事务特性， 以及数据访问类更新加载的特性
+	 */
+	private UserBlogDao dao=Query.create(UserBlogDao.class);
+	
+	public void findUserBlogs(int user_id){
+		for(UserBlogs x: dao.selectUserBlogs(user_id)){
+			System.out.println(x.getContent());
+		}
+	}
+}
+```
+
+## 动态更新-数据访问类
+
+将修改后的 UserBlogDao.java 文件(可包含子目录) 放置到目录  ./monalisa/sql 即可实现在运行时更新数据访问接口.
+
+**受限于JVM的代码热修改, 动态更新的数据访问类有如下一些限制**
+* 不能增加或修改方法的签名
+* 不能增加或修改类的成员变量 (但方法中的变量和代码可以任意修改)
+
+_数据访问类的更新判断标准为：_
+* 如果类包含有版本号字段: $VERSION$ ,  加载最高的版本号作为运行的类
+* 否则比较.class和*.java文件的更新日期, 加载最新的日期作为运行的类
+
+# Maven: 
+```xml
+	<dependency>
+		<groupId>com.tsc9526</groupId>
+		<artifactId>monalisa-core</artifactId>
+		<version>1.0.3</version>
+	</dependency>
+``` 
