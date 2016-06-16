@@ -1,4 +1,3 @@
-Welcome to the monalisa-db wiki!
 
 * [代码生成器](Code Generator) (  [Java命令行](Code Generator#Java命令行) / [maven编译](Code Generator#maven编译) / [eclipse插件](Code Generator#eclipse插件)        )
 * 动态SQL: [Java版本](Dynamic Java Files)    [Jsp版本](Dynamic SQL Files)
