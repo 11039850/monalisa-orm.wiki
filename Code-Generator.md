@@ -1,8 +1,8 @@
-# Code generator
+# 代码生成器 (3种方式,任选一种， 也可混用）
 
-## java command
+## Java命令行
 
-Call DBGeneratorMain in your java project.
+手工执行, 在Java工程中手工调用: DBGeneratorMain. 
 
 ```java
 
@@ -20,7 +20,7 @@ Call DBGeneratorMain in your java project.
     	}
     }
 ```
-## maven compile
+## maven 编译
 ```xml
 		
 		<plugins>
@@ -67,21 +67,21 @@ Call DBGeneratorMain in your java project.
 		</plugins>
 ```
 
-## eclipse plugin 
+## eclipse 插件 
 <a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2815718" class="drag" title="Drag to your running Eclipse workspace to install monalisa-eclipse"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install monalisa-db" /></a>
 
 * Download [plugin](https://github.com/11039850/monalisa-core/raw/master/plugins/com.tsc9526.monalisa.plugin.eclipse_1.0.0.jar) and place to eclipse/plugins directory
 * Restart eclipse
 
-### Support written multiple-line syntax in the Java code. 
-[Multiple-line syntax](https://github.com/11039850/monalisa-db/wiki/Multiple-line%20syntax)
+### 多行语法支持 
+插件安装后, 无需配置, 直接支持书写多行字符串。 详情参考：[多行语法](https://github.com/11039850/monalisa-db/wiki/Multiple-line%20syntax)
 
 ![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/multi_lines.png)
 
-### Using the database takes only 1 line of code
-* Ensure Annotation Processing enabled (Properties->Java Compiler)
+### 一行代码即可生成数据库访问代码 (Ctrl+S 保存， 即可自动生成代码）
+* 需要设置工程属性(Properties->Java Compiler->Annotation Processing), 开启"annotation processing", 并保证JDK编译版本为1.6或以上.
 ![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/db_save.jpg)
 
-### Support dynamic SQL code auto to result class
-* Ensure @Select checked (Preferences->Java->Editor->Save Action -> Configure -> monalisa)
+### SQL代码在编辑时，即可自动生成映射类
+* 需设置Eclipse (Window->Preferences->Java->Editor->Save Action -> Configure -> monalisa) 启用 @Select 
 ![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/select_save.jpg)
