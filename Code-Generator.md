@@ -74,10 +74,13 @@
 ## eclipse插件 
 <a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2815718" class="drag" title="Drag to your running Eclipse workspace to install monalisa-eclipse"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install monalisa-db" /></a>
 
-* Download [plugin](https://github.com/11039850/monalisa-core/raw/master/plugins/com.tsc9526.monalisa.plugin.eclipse_1.0.0.jar) and place to eclipse/plugins directory
-* Restart eclipse
+或者
+
+* 直接下载 [plugin](https://github.com/11039850/monalisa-core/raw/master/plugins/com.tsc9526.monalisa.plugin.eclipse_1.0.0.jar) ,把该文件放到目录: eclipse/plugins
+* 重启Eclipse
 
 ### 多行语法支持 
+
 插件安装后, 无需配置, 直接支持书写多行字符串。 详情参考：[多行语法](https://github.com/11039850/monalisa-db/wiki/Multiple-line%20syntax)
 
 使用效果如下图：
@@ -85,7 +88,9 @@
 ![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/multi_lines.png)
 
 ### 一行代码即可生成数据库访问代码 (Ctrl+S 保存， 即可自动生成代码）
-* 需要设置工程属性(Properties->Java Compiler->Annotation Processing), 开启"annotation processing", 并保证JDK编译版本为1.6或以上.
+
+* 需要设置工程属性(Properties->Java Compiler), JDK编译版本为1.6或以上.
+* 需要设置工程属性(Properties->Java Compiler->Annotation Processing), 开启"annotation processing", 
 
 使用效果如下图：
 
