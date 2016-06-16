@@ -1,7 +1,7 @@
 Welcome to the monalisa-db wiki!
 
-1. [Code Generator](Code Generator)
-2. [Dynamic SQL Files](Dynamic SQL Files)
-3. [Use config file](Use config file)
-4. [Multiple-line syntax](Multiple-line syntax)
-5. [Plugin install](Code Generator#eclipse-plugin)
+* [代码生成器](Code Generator)
+* 动态SQL: [Java版本](Dynamic Java Files)    [Jsp版本](Dynamic SQL Files)
+* [多行字符串](Multiple-line syntax)
+* [使用配置文件](Use config file)
+* [插件安装](Code Generator#eclipse-plugin)
