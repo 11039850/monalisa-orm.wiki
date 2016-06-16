@@ -126,3 +126,5 @@ _数据访问类的更新判断标准为：_
 		<version>1.0.3</version>
 	</dependency>
 ``` 
+
+[完整示例参考](https://github.com/11039850/monalisa-example)
