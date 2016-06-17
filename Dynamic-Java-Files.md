@@ -170,14 +170,4 @@ _类更新时会输入如下日志信息:_
 	<Replace> class: test.dao.UserBlogDao, version: 1 -> 2, timestamp: 20160616190222 -> 20160617095725
 	***************************************************************************************************
 
-
-# Maven: 
-```xml
-	<dependency>
-		<groupId>com.tsc9526</groupId>
-		<artifactId>monalisa-core</artifactId>
-		<version>1.0.3</version>
-	</dependency>
-``` 
-
 [例子工程](https://github.com/11039850/monalisa-example)
