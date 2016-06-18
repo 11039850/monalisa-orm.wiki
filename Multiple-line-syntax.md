@@ -8,7 +8,7 @@
 4. ~ or = indicates that multiline strings (*Note*: ** and ~ are closely linked, not preceded by white-space characters)
 <Br/> ~: Ignore blank lines at the beginning and the first non-blank line as the indenting standards
 <Br/> =: Keep full format
-5. 0-n a white-space characters
+5. 0-n white-space characters
 6. { multiline string start flag
 7. any text content(*Note*: If the content contains a comment terminator */ you will need to write *\/ the 3 characters instead)
 8. } multiline string end flag
