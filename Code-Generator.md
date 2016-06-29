@@ -96,7 +96,7 @@
 
 ![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/db_save.jpg)
 
-### SQL代码在编辑时，即可自动生成映射类
+### 动态SQL代码自动生成DTO
 * 需设置Eclipse (Window->Preferences->Java->Editor->Save Action -> Configure -> monalisa) 启用 @Select 
 
 使用效果如下图：
