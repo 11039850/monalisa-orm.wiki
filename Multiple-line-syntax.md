@@ -25,7 +25,7 @@ Video reference ([Youtube](http://www.youtube.com/watch?v=3qpr0J7D7cQ) or [Youku
 
 In order to facilitate writing, you can setup java editor templates, so just need to enter "mline" in a Java Editor, will automatically insert the multiple-line syntax, very convenient!
 
-_Template setting method: Windows->Preferences->Java->Editor->Templates, create new a name: mline, input:_ 
+_Template setting: Windows->Preferences->Java->Editor->Templates, create new a name: mline, input:_ 
 
 `""/**~{${cursor}}*/`
 
