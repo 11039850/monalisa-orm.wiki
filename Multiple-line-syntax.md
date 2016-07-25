@@ -55,7 +55,7 @@ SELECT *
 String name="zzg";
 System.out.println(""/**~!{
 	This is an example with var$:
-	name="$name" OR name=${name} OR ${"zzg".equals(name)?"A":"B"}
+	name="$name" OR name=${name} OR ${"zzgA".equals(name)?"A":"B"}
 }*/);
 ```
 ```sql
