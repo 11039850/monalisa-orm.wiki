@@ -54,15 +54,13 @@ SELECT *
 ```java
 String name="zzg";
 System.out.println(""/**~!{
-	SELECT * 
-	FROM user
-	WHERE name="$name"
+	This is an example with var$:
+	name="$name" OR name=${name} OR ${"zzg".equals(name)?"A":"B"}
 }*/);
 ```
 ```sql
-SELECT * 
-FROM user
-WHERE name="zzg"
+This is an example with var$:
+name="zzg" OR name=zzg OR B
 ```
 
 =================================================================
