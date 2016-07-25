@@ -49,6 +49,22 @@ SELECT *
 	FROM user
 	WHERE name="zzg"
 ```
+
+=================================================================
+```java
+String name="zzg";
+System.out.println(""/**~!{
+	SELECT * 
+	FROM user
+	WHERE name="$name"
+}*/);
+```
+```sql
+SELECT * 
+FROM user
+WHERE name="zzg"
+```
+
 =================================================================
 ```java
 System.out.println("	"/**~{
