@@ -27,48 +27,48 @@
 ## maven编译
 ```xml
 		
-		<plugins>
-			<plugin>
-				<artifactId>maven-compiler-plugin</artifactId>
-				<version>3.1</version>
+<plugins>
+	<plugin>
+		<artifactId>maven-compiler-plugin</artifactId>
+		<version>3.1</version>
+		<configuration>
+			<source>1.6</source>
+			<target>1.6</target>
+			<annotationProcessors>
+				<annotationProcessor>
+					com.tsc9526.monalisa.orm.processor.DBAnnotationProcessor
+				</annotationProcessor>
+			</annotationProcessors>
+		</configuration>
+	</plugin>
+	<plugin>
+		<groupId>org.apache.maven.plugins</groupId>
+		<artifactId>maven-resources-plugin</artifactId>
+		<version>2.6</version>
+		<executions>
+			<execution>
+				<id>copy-resources</id>
+				<phase>compile</phase>
+				<goals>
+					<goal>copy-resources</goal>
+				</goals>
 				<configuration>
-					<source>1.6</source>
-					<target>1.6</target>
-					<annotationProcessors>
-						<annotationProcessor>
-							com.tsc9526.monalisa.orm.processor.DBAnnotationProcessor
-						</annotationProcessor>
-					</annotationProcessors>
+					<encoding>UTF-8</encoding>
+					<outputDirectory>${basedir}/target/classes</outputDirectory>
+					<resources>
+						<resource>
+							<directory>target/generated-sources/annotations</directory>
+							<excludes>
+								<exclude>**/*.java</exclude>
+							</excludes>
+							<filtering>false</filtering>
+						</resource>
+					</resources>
 				</configuration>
-			</plugin>
-			<plugin>
-				<groupId>org.apache.maven.plugins</groupId>
-				<artifactId>maven-resources-plugin</artifactId>
-				<version>2.6</version>
-				<executions>
-					<execution>
-						<id>copy-resources</id>
-						<phase>compile</phase>
-						<goals>
-							<goal>copy-resources</goal>
-						</goals>
-						<configuration>
-							<encoding>UTF-8</encoding>
-							<outputDirectory>${basedir}/target/classes</outputDirectory>
-							<resources>
-								<resource>
-									<directory>target/generated-sources/annotations</directory>
-									<excludes>
-										<exclude>**/*.java</exclude>
-									</excludes>
-									<filtering>false</filtering>
-								</resource>
-							</resources>
-						</configuration>
-					</execution>
-				</executions>
-			</plugin>
-		</plugins>
+			</execution>
+		</executions>
+	</plugin>
+</plugins>
 ```
 
 ## eclipse插件 
