@@ -12,7 +12,7 @@
 
 	package example.monalisa.db;
 
-	import com.tsc9526.monalisa.core.generator.DBGeneratorMain;
+	import com.tsc9526.monalisa.orm.tools.generator.DBGeneratorMain;
 
 	public class ModelGenerator {
     	public static void main(String[] args) {
@@ -36,7 +36,7 @@
 					<target>1.6</target>
 					<annotationProcessors>
 						<annotationProcessor>
-							com.tsc9526.monalisa.core.processor.DBAnnotationProcessor
+							com.tsc9526.monalisa.orm.processor.DBAnnotationProcessor
 						</annotationProcessor>
 					</annotationProcessors>
 				</configuration>
@@ -72,20 +72,20 @@
 ```
 
 ## eclipse插件 
-<a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2815718" class="drag" title="Drag to your running Eclipse workspace to install monalisa-eclipse"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install monalisa-db" /></a>
+<a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2815718" class="drag" title="Drag to your running Eclipse workspace to install monalisa-eclipse"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install monalisa-orm" /></a>
 
 或者
 
-* 直接下载 [plugin](https://github.com/11039850/monalisa-core/raw/master/plugins/com.tsc9526.monalisa.plugin.eclipse_1.0.0.jar) ,把该文件放到目录: eclipse/plugins
+* 直接下载 [plugin](https://github.com/11039850/monalisa-orm/raw/master/plugins/com.tsc9526.monalisa.plugin.eclipse_1.6.0.jar) ,把该文件放到目录: eclipse/plugins
 * 重启Eclipse
 
 ### 多行语法支持 
 
-插件安装后, 无需配置, 直接支持书写多行字符串。 详情参考：[多行语法](https://github.com/11039850/monalisa-db/wiki/Multiple-line%20syntax)
+插件安装后, 无需配置, 直接支持书写多行字符串。 详情参考：[多行语法](https://github.com/11039850/monalisa-orm/wiki/Multiple-line%20syntax)
 
 使用效果如下图：
 
-![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/multi_lines.png)
+![image](https://github.com/11039850/monalisa-orm/raw/master/doc/images/multi_lines.png)
 
 ### 一行代码即可生成数据库访问代码 (Ctrl+S 保存， 即可自动生成代码）
 
@@ -94,7 +94,7 @@
 
 使用效果如下图：
 
-![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/db_save.jpg)
+![image](https://github.com/11039850/monalisa-orm/raw/master/doc/images/db_save.jpg)
 
 ### 动态SQL代码自动生成DTO
 * 需设置Eclipse (Window->Preferences->Java->Editor->Save Action -> Configure -> monalisa) 启用 @Select 
