@@ -4,8 +4,7 @@
 
 1: 假定数据库为本机: test, 用户名和密码均为: root
 ```java
-@DB(url="jdbc:mysql://127.0.0.1:3306/test?allowMultiQueries=true" 
-	,username="root", password="root")
+@DB(url="jdbc:mysql://127.0.0.1:3306/test?allowMultiQueries=true",username="root",password="root")
 public interface TestDB {  
 	//该定义方便后续直接执行查询
 	public static DBConfig DB=DBConfig.fromClass(TestDB.class); 
