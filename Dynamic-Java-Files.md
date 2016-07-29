@@ -4,9 +4,11 @@
 
 1: 假定数据库为本机: test, 用户名和密码均为: root
 ```java
-@DB(url="jdbc:mysql://127.0.0.1:3306/test?allowMultiQueries=true" ,username="root", password="root")
+@DB(url="jdbc:mysql://127.0.0.1:3306/test?allowMultiQueries=true" 
+   ,username="root", password="root")
 public interface TestDB {  
-	public static DBConfig DB=DBConfig.fromClass(TestDB.class); //该定义方便后续直接执行查询
+	//该定义方便后续直接执行查询
+	public static DBConfig DB=DBConfig.fromClass(TestDB.class); 
 }
 ```
 2: 创建测试表和数据
@@ -41,11 +43,12 @@ public class Create {
 			INSERT INTO `user`(id,name,passwd,status)VALUES(2,"zzg2","123",1);
 			INSERT INTO `user`(id,name,passwd,status)VALUES(3,"zzg3","123",1);
 			
-			INSERT INTO `blog`(user_id,title,content,status,create_time)VALUES(1,'Hello-11','Test Content 11',1,now());
-			INSERT INTO `blog`(user_id,title,content,status,create_time)VALUES(1,'Hello-12','Test Content 12',1,now());
-			INSERT INTO `blog`(user_id,title,content,status,create_time)VALUES(1,'Hello-13','Test Content 13',1,now());
-			INSERT INTO `blog`(user_id,title,content,status,create_time)VALUES(1,'Hello-14','Test Content 14',0,now());
-			INSERT INTO `blog`(user_id,title,content,status,create_time)VALUES(1,'Hello-15','Test Content 15',0,now());
+			INSERT INTO `blog`(user_id,title,content,status,create_time)VALUES
+				(1,'Hello-11','Test Content 11',1,now()),
+				(1,'Hello-12','Test Content 12',1,now()),
+				(1,'Hello-13','Test Content 13',1,now()),
+				(1,'Hello-14','Test Content 14',0,now()),
+				(1,'Hello-15','Test Content 15',0,now());
 		}*/);
 	}
 }
