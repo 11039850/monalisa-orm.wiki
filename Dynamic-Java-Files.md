@@ -5,7 +5,7 @@
 1: 假定数据库为本机: test, 用户名和密码均为: root
 ```java
 @DB(url="jdbc:mysql://127.0.0.1:3306/test?allowMultiQueries=true" 
-   ,username="root", password="root")
+	,username="root", password="root")
 public interface TestDB {  
 	//该定义方便后续直接执行查询
 	public static DBConfig DB=DBConfig.fromClass(TestDB.class); 
@@ -25,7 +25,7 @@ public class Create {
 			  `id`     int(11)     NOT NULL AUTO_INCREMENT COMMENT '用户ID',
 			  `name`   varchar(64) NOT NULL                COMMENT '用户名称',
 			  `passwd` varchar(64) DEFAULT '123456'        COMMENT '用户密码' ,
-			  `status` int(11)     DEFAULT 1               COMMENT '用户状态: 0-禁用, 1-正常',
+			  `status` int(11)     DEFAULT 1               COMMENT '用户状态',
 			  PRIMARY KEY (`id`)
 			) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT '用户表';
 			 
@@ -35,7 +35,7 @@ public class Create {
 			  `title`   varchar(64)  NOT NULL                COMMENT '博客标题',
 			  `content` text     DEFAULT NULL                COMMENT '博客内容' ,
 			  `create_time` DATETIME NOT NULL                COMMENT '创建时间' ,
-			  `status` int(11)   DEFAULT NULL                COMMENT '博客状态: 0-禁用, 1-正常',
+			  `status` int(11)   DEFAULT NULL                COMMENT '博客状态',
 			  PRIMARY KEY (`id`)
 			) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT '博客表';
 		 
