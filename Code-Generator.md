@@ -81,7 +81,7 @@ OR
 
 ### Multiline Strings 
 
-Plugin installed, you can write multiline strings. For detail: [Multi-lines Syntax](https://github.com/11039850/monalisa-orm/wiki/Multiple-line%20syntax)
+Plugin installed, you can write multiline strings. For detail: [Multiline Syntax](https://github.com/11039850/monalisa-orm/wiki/Multiple-line%20syntax)
 
 Effect as shown below:
 
