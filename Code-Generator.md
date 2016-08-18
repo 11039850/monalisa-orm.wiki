@@ -1,8 +1,8 @@
 # Code generator
 
-* [Java Build](#Java-Build)
-* [Maven Build](#Maven-Build)
-* [Eclipse Plugin](#Eclipse-Plugin)
+* [Java Build](#java-build)
+* [Maven Build](#maven-build)
+* [Eclipse Plugin](#eclipse-plugin)
 
 ## Java Build
 
