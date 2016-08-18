@@ -1,12 +1,12 @@
-# 代码生成器
+# Code generator
 
-* [Java命令行](#Java命令行)
-* [maven编译](#maven编译)
-* [eclipse插件](#eclipse插件)
+* [Java Build](#Java Build)
+* [Maven Build](#Maven Build)
+* [Eclipse Plugin](#Eclipse Plugin)
 
-## Java命令行
+## Java Build
 
-手工执行, 在Java工程中手工调用: DBGeneratorMain. 
+For example:
 
 ```java
 
@@ -24,7 +24,7 @@
     	}
     }
 ```
-## maven编译
+## Maven Build
 ```xml
 		
 <plugins>
@@ -71,34 +71,35 @@
 </plugins>
 ```
 
-## eclipse插件 
+## Eclipse Plugin 
 <a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2815718" class="drag" title="Drag to your running Eclipse workspace to install monalisa-eclipse"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install monalisa-orm" /></a>
 
-或者
+OR
 
-* 直接下载 [plugin](https://github.com/11039850/monalisa-orm/raw/master/plugins/com.tsc9526.monalisa.plugin.eclipse_1.6.0.jar) ,把该文件放到目录: eclipse/plugins
-* 重启Eclipse
+* Download [plugin](https://github.com/11039850/monalisa-orm/raw/master/plugins/com.tsc9526.monalisa.plugin.eclipse_1.6.0.jar) ,Place the jar to : eclipse/plugins
+* Restart Eclipse
 
-### 多行语法支持 
+### Multiline Strings 
 
-插件安装后, 无需配置, 直接支持书写多行字符串。 详情参考：[多行语法](https://github.com/11039850/monalisa-orm/wiki/Multiple-line%20syntax)
+Plugin installed, you can write multiline strings. For detail: [Multi-lines Syntax](https://github.com/11039850/monalisa-orm/wiki/Multiple-line%20syntax)
 
-使用效果如下图：
+Effect as shown below:
 
 ![image](https://github.com/11039850/monalisa-orm/raw/master/doc/images/multi_lines.png)
 
-### 一行代码即可生成数据库访问代码 (Ctrl+S 保存， 即可自动生成代码）
 
-* 需要设置工程属性(Properties->Java Compiler), JDK编译版本为1.6或以上.
-* 需要设置工程属性(Properties->Java Compiler->Annotation Processing), 开启"annotation processing", 
+### Auto generate the model classes (Saved: Ctrl+S）
 
-使用效果如下图：
+* Need setup project properties(Properties->Java Compiler), JDK compile version >= 1.6 
+* Need setup project properties(Properties->Java Compiler->Annotation Processing), Enable option: "annotation processing", 
+
+Effect as shown below:
 
 ![image](https://github.com/11039850/monalisa-orm/raw/master/doc/images/db_save.jpg)
 
-### 动态SQL代码自动生成DTO
-* 需设置Eclipse (Window->Preferences->Java->Editor->Save Action -> Configure -> monalisa) 启用 @Select 
+### Auto generate DTOs according the SQL code
+* Need setup eclipse (Window->Preferences->Java->Editor->Save Action -> Configure -> monalisa), Enable option: @Select 
 
-使用效果如下图：
+Effect as shown below:
 
 ![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/select_save.jpg)
