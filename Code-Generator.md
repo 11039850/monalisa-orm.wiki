@@ -75,7 +75,7 @@ For example:
 
 OR
 
-* Download [plugin](https://github.com/11039850/monalisa-orm/raw/master/plugins/com.tsc9526.monalisa.plugin.eclipse_1.6.0.jar) ,Place the jar to : eclipse/plugins
+* Download [plugin](https://github.com/11039850/monalisa-orm/raw/master/plugins/com.tsc9526.monalisa.plugin.eclipse_1.7.0.jar) ,Place the jar to : eclipse/plugins
 * Restart Eclipse
 
 ### Multiline Strings 
