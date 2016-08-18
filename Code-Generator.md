@@ -2,7 +2,7 @@
 
 * [Java Build](#Java Build)
 * [Maven Build](#Maven Build)
-* [Eclipse Plugin](#Eclipse Plugin)
+* #[Eclipse Plugin](Eclipse Plugin)
 
 ## Java Build
 
