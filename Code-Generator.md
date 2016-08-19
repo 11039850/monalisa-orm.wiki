@@ -90,7 +90,7 @@ Effect as shown below:
 
 * Need to set up project(Properties->Java Compiler)
  
-  JDK compile version **>= 1.6** 
+  JDK compliance: **>= 1.6** 
 * Need to set up project(Properties->Java Compiler->Annotation Processing)
 
   Enable this option: **Enable annotation processing**
