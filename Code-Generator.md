@@ -10,19 +10,17 @@ For example:
 
 ```java
 
-	package example.monalisa.db;
-
-	import com.tsc9526.monalisa.orm.tools.generator.DBGeneratorMain;
-
-	public class ModelGenerator {
-    	public static void main(String[] args) {
-    		//Generate Model classes to directory: src/main/java OR src
-	    	DBGeneratorMain.generateModelClass(Test.class); 
-	    	
-	    	//Generate SQL result classes and interface from sql files
-	    	DBGeneratorMain.generateSqlQueryClass();
-    	}
-    }
+	@DB(url="jdbc:mysql://127.0.0.1:3306/test",username="root",  password="root")
+	public interface TestDB {        
+		public static DBConfig DB=DBConfig.fromClass(TestDB.class);
+	               
+		public static class Generate{        
+			public static void main(String[] args) { 
+				//Generate Model classes to directory: src/main/java OR src  
+				DBGeneratorMain.generateModelClass(TestDB.class);		          
+			}  
+		}
+	}
 ```
 ## Maven Build
 ```xml
