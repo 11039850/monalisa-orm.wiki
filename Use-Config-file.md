@@ -5,7 +5,7 @@
 	public interface TestDB{}
 ```
 
-db.cfg file content like this:
+db.cfg file's content looks like this:
 
 ```shell
 	
