@@ -221,8 +221,13 @@ db.cfg file's content looks like this:
 * **TABLE**
 
      Meaning: this property is a configuration item for a table scope level, 
-      you can specify a value for each table. for example:
+     
+     you can specify a value for each table. for example:
+
+```shell     
+     
      DB.cfg.modelClass      = MyBaseModelClassName 
      DB.cfg.modelClass.user = MyUserModelClassName 
-      All generated model classes will be extends from MyBaseModelClassName except for model: "user",
-      the model: "user" will be extends from MyUserModelClassName 
+```
+
+All generated model classes will be extends from MyBaseModelClassName except for model: "user", the model: "user" will be extends from MyUserModelClassName 
