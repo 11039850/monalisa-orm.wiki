@@ -89,15 +89,15 @@ Effect as shown below:
 
 ### Auto generate the model classes (Saved: Ctrl+S）
 
-* Need setup project properties(Properties->Java Compiler), JDK compile version >= 1.6 
-* Need setup project properties(Properties->Java Compiler->Annotation Processing), Enable option: "annotation processing", 
+* Need to set up project(Properties->Java Compiler), JDK compile version >= 1.6 
+* Need to set up project(Properties->Java Compiler->Annotation Processing), Enable option: "annotation processing", 
 
 Effect as shown below:
 
 ![image](https://github.com/11039850/monalisa-orm/raw/master/doc/images/db_save.jpg)
 
 ### Auto generate DTOs according the SQL code
-* Need setup eclipse (Window->Preferences->Java->Editor->Save Action -> Configure -> monalisa), Enable option: @Select 
+* Need to set up eclipse (Window->Preferences->Java->Editor->Save Action -> Configure -> monalisa), Enable option: @Select 
 
 Effect as shown below:
 
