@@ -1,9 +1,9 @@
 
-* [代码生成器](Code Generator) (  [Java命令行](Code Generator#Java命令行) / [maven编译](Code Generator#maven编译) / [eclipse插件](Code Generator#eclipse插件)        )
-* 动态加载: [Java版本](Dynamic Java Files)    [Jsp版本](Dynamic SQL Files)
-* [多行字符串](Multiple-line syntax)
-* [使用配置文件](Use config file)
-* [插件安装](Code Generator#eclipse插件)
+* [Code Generator](Code Generator) (  [Java Build](Code Generator#java-build) / [Maven Build](Code Generator#maven-build) / [Eclipse Plugin](Code Generator#eclipse-plugin)        )
+* Dynamic load DAO: [Java Version](Dynamic Java Files)    [Jsp Version](Dynamic SQL Files)
+* [Multiline strings](Multiple-line syntax)
+* [Configuration](Use config file)
+* [Plugin Install](Code Generator#eclipse-plugin)
 
 
-[例子工程](https://github.com/11039850/monalisa-example)
+[Example Project](https://github.com/11039850/monalisa-example)
