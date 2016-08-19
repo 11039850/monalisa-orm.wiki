@@ -134,7 +134,7 @@ db.cfg file's content looks like this:
 
 	[scope: TABLE]
 	
-	A base mode class, which must be extends of com.tsc9526.monalisa.orm.model.Model 
+	A base mode class, which inherits from com.tsc9526.monalisa.orm.model.Model 
 	
 * **modelListener =**
 
@@ -230,4 +230,4 @@ db.cfg file's content looks like this:
      DB.cfg.modelClass.user = MyUserModelClassName 
 ```
 
-All generated model classes will be extends from MyBaseModelClassName except for model: "user", the model: "user" will be extends from MyUserModelClassName 
+All generated model classes which inherits from MyBaseModelClassName except for model: "user", the model: "user" will inherits from MyUserModelClassName 
