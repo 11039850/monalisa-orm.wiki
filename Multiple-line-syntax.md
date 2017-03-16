@@ -50,7 +50,8 @@ SELECT *
 	WHERE name="zzg"
 ```
 
-=================================================================
+<hr>
+
 ```java
 String name="zzg";
 System.out.println(""/**~!{
@@ -63,7 +64,8 @@ This is an example with var$:
 name="zzg" OR name=zzg OR B
 ```
 
-=================================================================
+<hr>
+
 ```java
 System.out.println("	"/**~{
 	SELECT * 
@@ -77,7 +79,8 @@ FROM user
 WHERE name="zzg"
 ```
 
-=================================================================
+<hr>
+
 ```java
 String lines = "H"/**~ {
 	ello *\/
@@ -90,7 +93,8 @@ Hello */
 {"World!"}  \r\n
 ```
 
-=================================================================
+<hr>
+
 ```java
 String lines = "H"/**= {
 	ello *\/
