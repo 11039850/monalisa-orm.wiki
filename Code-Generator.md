@@ -17,7 +17,7 @@ For example:
 		public static class Generate{        
 			public static void main(String[] args) { 
 				//Generate Model classes to directory: src/main/java OR src  
-				DBGeneratorMain.generateModelClass(TestDB.class);		          
+				DBModelGenerateMain.generateModelClass(TestDB.class);		          
 			}  
 		}
 	}
