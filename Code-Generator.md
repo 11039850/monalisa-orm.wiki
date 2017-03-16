@@ -75,15 +75,6 @@ OR
 * Download [plugin](https://github.com/11039850/monalisa-orm/raw/master/plugins/com.tsc9526.monalisa.plugin.eclipse_2.0.0.jar) ,Place the jar to : eclipse/plugins
 * Restart Eclipse
 
-### Multiline Strings 
-
-Plugin installed, you can write multiline strings. For detail: [Multiline Syntax](https://github.com/11039850/monalisa-orm/wiki/Multiple-line%20syntax)
-
-Effect as shown below:
-
-![image](https://github.com/11039850/monalisa-orm/raw/master/doc/images/multi_lines.png)
-
-
 ### Auto generate the model classes (Saved: Ctrl+S）
 
 * Need to set up project(Properties->Java Compiler)
@@ -105,3 +96,11 @@ Like this:
 Like this:
 
 ![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/select_save.jpg)
+
+### Multiline Strings 
+
+Plugin installed, you can write multiline strings. For detail: [Multiline Syntax](https://github.com/11039850/monalisa-orm/wiki/Multiple-line%20syntax)
+
+Effect as shown below:
+
+![image](https://github.com/11039850/monalisa-orm/raw/master/doc/images/multi_lines.png)
