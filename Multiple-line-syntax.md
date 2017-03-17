@@ -8,12 +8,13 @@
 4. ~ or = indicates that multiline strings (*Note*: ** and ~ are closely linked, not preceded by white-space characters)
 <Br/> ~: Ignore blank lines at the beginning and the first non-blank line as the indenting standards
 <Br/> =: Keep full format
-5. 0-n white-space characters
-6. { multiline string start flag
-7. any text content(*Note*: If the content contains a comment terminator */ you will need to write *\/ the 3 characters instead)
-8. } multiline string end flag
-9. 0-n white-space characters
-10. */ standard java documentation comment terminator flag
+5. ! [option] Indicates that the string contains a number of variables
+6. 0-n white-space characters
+7. { multiline string start flag
+8. any text content(*Note*: If the content contains a comment terminator */ you will need to write *\/ the 3 characters instead)
+9. } multiline string end flag
+10. 0-n white-space characters
+11. */ standard java documentation comment terminator flag
    
 Plugin installed, you can follow the above syntax for writing a multiline string.
 
