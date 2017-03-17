@@ -17,9 +17,9 @@
    
 Plugin installed, you can follow the above syntax for writing a multiline string.
 
-![image](https://github.com/11039850/monalisa-orm/raw/master/doc/images/mlines.gif)
-
 <a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2815718" class="drag" title="Drag to your running Eclipse workspace to install monalisa-eclipse"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install monalisa-db" /></a>
+
+![image](https://github.com/11039850/monalisa-orm/raw/master/doc/images/mlines.gif)
 
  
 # References
