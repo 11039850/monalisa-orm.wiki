@@ -75,6 +75,8 @@ OR
 * Download [plugin](https://github.com/11039850/monalisa-orm/raw/master/plugins/com.tsc9526.monalisa.plugin.eclipse_2.0.0.jar) ,Place the jar to : eclipse/plugins
 * Restart Eclipse
 
+[Plugin source code](https://github.com/11039850/monalisa-eclipse)
+
 ### Auto generate the model classes (Saved: Ctrl+S）
 
 * Need to set up project(Properties->Java Compiler)
