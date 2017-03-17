@@ -14,7 +14,7 @@
 8. any text content(*Note*: If the content contains a comment terminator */ you will need to write *\/ the 3 characters instead)
 9. } multiline string end flag
 10. 0-n white-space characters
-11. */ standard java documentation comment terminator flag
+11. */ standard java documentation comment end flag
    
 Plugin installed, you can follow the above syntax for writing a multiline string.
 
