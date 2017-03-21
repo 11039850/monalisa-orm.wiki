@@ -1,7 +1,7 @@
 
 *  [Code Generator](Code-Generator)
  ( [Java Build](Code-Generator#java-build) | [Maven Build](Code-Generator#maven-build) | [Eclipse Plugin](Code-Generator#eclipse-plugin)  )
-*  [Dynamic load DAO](Dynamic-Java-Files)
+*  [Dynamic load SQL](Dynamic-load-SQL)
 *  [Multiline strings](Multiple-line-syntax)
 *  [Configuration](Use-config-file)
 
