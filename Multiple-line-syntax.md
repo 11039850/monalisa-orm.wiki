@@ -29,6 +29,8 @@ _Template setting: Windows->Preferences->Java->Editor->Templates, create new a n
 
 `""/**~{${cursor}}*/`
 
+![image](https://github.com/11039850/monalisa-core/raw/master/doc/images/mlines_setup.jpg)
+
 **Special Note:**
 Move mouse on the light red areas, you can see the original java code.
 
