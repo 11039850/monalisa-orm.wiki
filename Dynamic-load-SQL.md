@@ -4,7 +4,8 @@
 
 1: 假定数据库为本机: test, 用户名和密码均为: root
 ```java
-@DB(url="jdbc:mysql://localhost:3306/test?allowMultiQueries=true",username="root",password="root")
+@DB(url="jdbc:mysql://localhost:3306/test?allowMultiQueries=true"
+  ,username="root",password="root")
 public interface TestDB {  
     //该定义方便后续直接执行查询
     public static DBConfig DB=DBConfig.fromClass(TestDB.class); 
@@ -169,9 +170,9 @@ _类更新时会输入如下日志信息:_
 
 ```
 Reload classes(1), Class-Path: ./target/monalisa/_java
-***************************************************************************************************
-<Replace> class: test.dao.UserBlogDao, version: 1 -> 2, timestamp: 20160616190222 -> 20160617095725
-***************************************************************************************************
+*******************************************************************************
+<Replace> class: test.dao.UserBlogDao, version: 1 -> 2, timestamp: xxx-> yyy
+*******************************************************************************
 ```
 
 [例子工程](https://github.com/11039850/monalisa-example)
