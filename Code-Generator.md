@@ -6,66 +6,62 @@
 
 ## Java Build
 
-For example:
-
 ```java
-
-	@DB(url="jdbc:mysql://127.0.0.1:3306/test",username="root",  password="root")
-	public interface TestDB {        
-		public static DBConfig DB=DBConfig.fromClass(TestDB.class);
+@DB(url="jdbc:mysql://127.0.0.1:3306/test",username="root",  password="root")
+public interface TestDB {        
+    public static DBConfig DB=DBConfig.fromClass(TestDB.class);
 	               
-		public static class Generate{        
-			public static void main(String[] args) { 
-				//Generate Model classes to directory: src/main/java OR src  
-				DBModelGenerateMain.generateModelClass(TestDB.class);		          
-			}  
-		}
-	}
+    public static class Generate{        
+      public static void main(String[] args) { 
+          //Generate Model classes to directory: src/main/java OR src  
+          DBModelGenerateMain.generateModelClass(TestDB.class);		          
+      }  
+    }
+}
 ```
 ## Maven Build
-```xml
-		
+```xml	
 <plugins>
-	<plugin>
-		<artifactId>maven-compiler-plugin</artifactId>
-		<version>3.1</version>
-		<configuration>
-			<source>1.6</source>
-			<target>1.6</target>
-			<annotationProcessors>
-				<annotationProcessor>
-					com.tsc9526.monalisa.orm.processor.DBAnnotationProcessor
-				</annotationProcessor>
-			</annotationProcessors>
-		</configuration>
-	</plugin>
-	<plugin>
-		<groupId>org.apache.maven.plugins</groupId>
-		<artifactId>maven-resources-plugin</artifactId>
-		<version>2.6</version>
-		<executions>
-			<execution>
-				<id>copy-resources</id>
-				<phase>compile</phase>
-				<goals>
-					<goal>copy-resources</goal>
-				</goals>
-				<configuration>
-					<encoding>UTF-8</encoding>
-					<outputDirectory>${basedir}/target/classes</outputDirectory>
-					<resources>
-						<resource>
-							<directory>target/generated-sources/annotations</directory>
-							<excludes>
-								<exclude>**/*.java</exclude>
-							</excludes>
-							<filtering>false</filtering>
-						</resource>
-					</resources>
-				</configuration>
-			</execution>
-		</executions>
-	</plugin>
+    <plugin>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.1</version>
+        <configuration>
+            <source>1.6</source>
+            <target>1.6</target>
+            <annotationProcessors>
+                <annotationProcessor>
+                    com.tsc9526.monalisa.orm.processor.DBAnnotationProcessor
+                </annotationProcessor>
+            </annotationProcessors>
+        </configuration>
+    </plugin>
+    <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-resources-plugin</artifactId>
+        <version>2.6</version>
+        <executions>
+            <execution>
+                <id>copy-resources</id>
+                <phase>compile</phase>
+                <goals>
+                    goal>copy-resources</goal>
+                </goals>
+                <configuration>
+                    <encoding>UTF-8</encoding>
+                    <outputDirectory>${basedir}/target/classes</outputDirectory>
+                    <resources>
+                        <resource>
+                            <directory>target/generated-sources/annotations</directory>
+                            <excludes>
+                                <exclude>**/*.java</exclude>
+                            </excludes>
+                            <filtering>false</filtering>
+                        </resource>
+                    </resources>
+                </configuration>
+            </execution>
+        </executions>
+    </plugin>
 </plugins>
 ```
 ## Eclipse Plugin
