@@ -1,4 +1,4 @@
-使用前，请参考 [这里](Code Generator#eclipse插件) 先安装插件
+使用前，请参考 [这里](Code-Generator#eclipse插件) 先安装插件
 
 ## 数据库定义
 
@@ -155,7 +155,7 @@ public class UserAction {
 
 ## 动态更新-数据访问类
 
-将修改后的 UserBlogDao.java 文件(可包含子目录) 放置到目录  ./monalisa/sql 即可实现在运行时更新数据访问接口.
+将修改后的 UserBlogDao.java 文件(可包含子目录) 放置到目录 ./monalisa/agent即可实现在运行时更新数据访问接口.
 
 **受限于JVM的代码热修改, 动态更新的数据访问类有如下一些限制**
 * 不能增加或修改方法的签名
@@ -163,7 +163,7 @@ public class UserAction {
 
 _数据访问类的更新判断标准为：_
 * 如果类包含有版本号字段: $VERSION$,    则加载最高的版本号作为运行的类
-* 否则比较运行期的.class和sql/*.java文件的更新日期, 加载最新的日期作为运行的类
+* 否则比较运行期的.class和agent/*.java文件的更新日期, 加载最新的日期作为运行的类
 
 _类更新时会输入如下日志信息:_
 
