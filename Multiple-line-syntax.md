@@ -9,7 +9,7 @@
 5. ! [option] Indicates that the string contains a number of variables
 6. 0-n white-space characters
 7. { multiline string start flag
-8. any text content(*Note*: If the content contains a comment terminator */ you will need to write *\/ the 3 characters instead)
+8. any text content(*Note*: If text content contains end flag: */ then use the 3 characters: *&#92;/  instead)
 9. } multiline string end flag
 10. 0-n white-space characters
 11. */ standard java documentation comment end flag
