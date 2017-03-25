@@ -6,7 +6,7 @@
 4. ~ or = indicates that multiline strings (*Note*: ** and ~ are closely at the order, no space)
 <Br/> ~: Ignore blank lines at the beginning and the first non-blank line as the indenting standards
 <Br/> =: Keep full format
-5. ! [option] Indicates that the string contains a number of variables
+5. ! [option] Indicates that the string can contain variables
 6. 0-n white-space characters
 7. { multiline string start flag
 8. any text content(*Note*: If text content contains end flag: */ then use: *&#92;/  instead)
