@@ -7,7 +7,7 @@
 <Br/> ~: Ignore blank lines at the beginning and the first non-blank line as the indenting standards
 <Br/> =: Keep full format
 5. ! [option] Indicates multiline string can contain variables that start with $. 
-<Br/> $var or ${var} or ${Java fragment}
+<Br/> $var or ${var} or ${Java program code fragment}
 <Br/> $$xyz means string: $xyz
 6. 0-n white-space characters
 7. { multiline string start flag
