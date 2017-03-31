@@ -11,7 +11,7 @@
 <Br/> $$xyz means string: $xyz
 6. 0-n white-space characters
 7. { multiline string start flag
-8. any text content(*Note*: If text content contains end flag: */ then use: *&#92;/  instead)
+8. any text content(*Note*: If text content contains end flag */ then use *&#92;/  instead)
 9. } multiline string end flag
 10. 0-n white-space characters
 11. */ standard java documentation comment end flag
