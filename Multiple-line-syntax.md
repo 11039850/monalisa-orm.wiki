@@ -16,7 +16,7 @@
 10. 0-n white-space characters
 11. */ standard java documentation comment end flag
    
-Plugin installed, you can follow the above syntax for writing multi-line strings. [plugin detail](https://github.com/11039850/monalisa-orm/wiki/Code-Generator#eclipse-plugin)
+Plugin installed, you can follow the above syntax for writing multiline string. [plugin detail](https://github.com/11039850/monalisa-orm/wiki/Code-Generator#eclipse-plugin)
 
 <a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2815718" class="drag" title="Drag to your running Eclipse workspace to install monalisa-eclipse"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png" alt="Drag to your running Eclipse workspace to install monalisa-db" /></a> 
 
