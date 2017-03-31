@@ -86,7 +86,7 @@ Like this:
 
 ![image](https://github.com/11039850/monalisa-orm/raw/master/doc/images/db_save.jpg)
 
-### Auto generate DTOs according the SQL code
+### Auto-Generate DTOs
 * Need to set up eclipse (Window->Preferences->Java->Editor->Save Action -> Configure -> monalisa)
 
   Enable this option: **@Select** 
