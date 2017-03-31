@@ -95,7 +95,7 @@ Like this:
 
 ![image](https://github.com/11039850/monalisa-db/raw/master/doc/images/select_save.jpg)
 
-### Multiline Strings 
+### Multiline String 
 
 Plugin installed, you can write multiline strings. For detail: [Multiline Syntax](https://github.com/11039850/monalisa-orm/wiki/Multiple-line%20syntax)
 
