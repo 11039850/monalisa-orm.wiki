@@ -73,7 +73,7 @@ OR
 
 [Plugin source code](https://github.com/11039850/monalisa-eclipse)
 
-### Auto generate the model classes (Saved: Ctrl+S）
+### Auto-generate model classes (Saved: Ctrl+S）
 
 * Need to set up project(Properties->Java Compiler)
  
