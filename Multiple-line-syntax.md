@@ -3,7 +3,7 @@
 1. any legal java string
 2. 0-n white-space characters (space,\t, \r, \n)
 3. /** standard java documentation comment start flag
-4. ~ or = indicates that multiline strings (*Note*: ** and ~ are closely at the order, no space)
+4. ~ or = indicates that multiline string (*Note*: ** and ~ are closely at the order, no space)
 <Br/> ~: Ignore blank lines at the beginning and the first non-blank line as the indenting standards
 <Br/> =: Keep full format
 5. ! [option] Indicates multiline string can contain variables that start with $. 
