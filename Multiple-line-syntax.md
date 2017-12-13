@@ -29,7 +29,7 @@ In order to easy writting, please setup Java editor templates, so just need to i
 
 _Template setting: Windows->Preferences->Java->Editor->Templates, create new name: mline, input:_ 
 
-`""/**~{${cursor}}*/`
+`""/**~!{${cursor}}*/`
 
 ![image](https://github.com/11039850/monalisa-core/raw/master/doc/images/mlines_setup.jpg)
 
