@@ -8,10 +8,10 @@
 <Br/> =: Keep full format
 5. ! [option] Indicates multiline string can contain variables that start with $. 
 <Br/> $var or ${var} or ${Java program code fragment}
-<Br/> $$xyz means string: $xyz
+<Br/> xyz means string: xyz
 6. 0-n white-space characters
 7. { multiline string start flag
-8. any text content(*Note*: If text content contains end flag */ then use *&#92;/  instead)
+8. any text content(*Note*: If text content contains end flag */ then use &;/  instead)
 9. } multiline string end flag
 10. 0-n white-space characters
 11. */ standard java documentation comment end flag
@@ -29,7 +29,7 @@ In order to easy writting, please setup Java editor templates, so just need to i
 
 _Template setting: Windows->Preferences->Java->Editor->Templates, create new name: mline, input:_ 
 
-`""/**~!{${cursor}}*/`
+`""{${cursor}}*/`
 
 ![image](https://github.com/11039850/monalisa-core/raw/master/doc/images/mlines_setup.jpg)
 
@@ -40,74 +40,72 @@ Move mouse on the light red areas, you can see the original java code.
 
 # Example
 
-```java
+java
 String lines = ""/**~ {
 	SELECT * 
 		FROM user
-		WHERE name="zzg"
+		WHERE name="abc"
 }*/;
 System.out.println(lines);
-```
-```sql
+
+sql
 SELECT * 
 	FROM user
-	WHERE name="zzg"
-```
+	WHERE name="abc"
+
 
 <hr>
 
-```java
-String name="zzg";
+java
+String name="abc";
 System.out.println(""/**~!{
 	This is an example with var$:
-	name="$name" OR name=${name} OR ${"zzgA".equals(name)?"A":"B"}
+	name="$name" OR name=${name} OR ${"xyz".equals(name)?"A":"B":"C"}
 }*/);
-```
-```sql
+
+sql
 This is an example with var$:
 name="zzg" OR name=zzg OR B
-```
+
 
 <hr>
 
-```java
-System.out.println("	"/**~{
+java
+System.out.println("	"{
 	SELECT * 
 	FROM user
 	WHERE name="zzg"
 }*/);
-```
-```sql
-	SELECT * 
+
+sql
+	SELECT 
 FROM user
-WHERE name="zzg"
-```
+WHERE name="xyz"
+
 
 <hr>
 
-```java
-String lines = "H"/**~ {
-	ello *\/
+java
+String lines = "Hello 
 	{"World!"}  \r\n
 }*/;
 System.out.println(lines);
-```
-```sql
-Hello */
+
+sql
+Hello
 {"World!"}  \r\n
-```
+
 
 <hr>
 
-```java
+java
 String lines = "H"/**= {
 	ello *\/
 	"World!"
 }*/;
 System.out.println(lines);
-```
-```sql
+
+sql
 H
 	ello */
 	"World!"
-```
